@@ -2,6 +2,22 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.33 · 22/12/2026
+
+- Libreria frese: ogni fresa del catalogo porta il nome commerciale scritto sulla confezione, con il gambo (1/8″, 4 mm, 6 mm), così si riconosce a colpo d'occhio.
+- Libreria frese, numero personale: a ogni fresa si può dare un proprio numero o sigla per ritrovarla nel proprio parco utensili. È solo un riferimento personale: non cambia il numero T scritto nel file NC.
+- Libreria frese, colonna «Numero personale» nell'elenco e campo nella scheda della fresa e nella finestra di creazione o modifica.
+- Libreria frese, modello 3D: dalla scheda della fresa si apre il modello 3D vero dell'utensile del catalogo, da ruotare e guardare. Mentre arriva compare «Caricamento del modello 3D…»; se manca, il programma lo dice.
+- Regolazioni delle lavorazioni in tre schede: «Regolazioni» con le voci di base, «Cose in più» con le aggiunte facoltative, «Confini e protezioni» con limiti e zone da non toccare. I comandi sono gli stessi di prima, solo ordinati.
+- Scheda «Cose in più»: se la lavorazione non ha aggiunte, la scheda lo scrive invece di restare vuota.
+- Scelta dei contorni dal disegno: il pulsante «Scegli contorni» apre una finestra con il disegno e l'elenco dei contorni chiusi. Passando su una voce il contorno si evidenzia; si spuntano quelli da usare e si conferma. Annullando resta tutto com'era.
+- Anteprima durante la lavorazione, movimento fluido: la fresa nell'anteprima segue la posizione vera della macchina anche dentro una riga lunga. Prima restava ferma fino alla riga successiva e poi saltava, soprattutto nei tratti dritti lunghi.
+- Anteprima durante la lavorazione: il disegno si aggiorna in modo continuo invece che a scatti, circa tre volte al secondo com'era prima.
+- Il materiale tolto e la barra di avanzamento seguono lo stesso punto della fresa, senza anticipare né restare indietro.
+- Se la posizione letta dalla macchina è lontana dal percorso, l'anteprima torna a seguire le righe del file come prima, senza mostrare posizioni inventate.
+- Con il quarto asse l'inseguimento tiene conto anche della rotazione.
+- Testi nuovi nelle cinque lingue: italiano, inglese, tedesco, francese e spagnolo.
+
 ## Versione 0.1.32 · 22/12/2026
 
 - Lavoro guidato, nuovo riquadro «Utensile per iniziare» nel passo Avvio: mostra l'utensile montato adesso sulla macchina e la prima fresa richiesta dal file, con numero e nome, così si vede subito se coincidono.

@@ -2,25 +2,27 @@
 
 **Prepara i percorsi CAM e porta il lavoro su Makera Z1 e Z1 Pro dalla stessa finestra.**
 
-Software indipendente di Alberto DevLabs · Versione 0.1.32
+Software indipendente di Alberto DevLabs · Versione 0.1.33
 
 <img src="assets/comune/adl-logo-piccolo.png" alt="Alberto DevLabs" width="160">
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.32 · 22/12/2026
+## Novità della versione 0.1.33 · 22/12/2026
 
-- Lavoro guidato, nuovo riquadro «Utensile per iniziare» nel passo Avvio: mostra l'utensile montato adesso sulla macchina e la prima fresa richiesta dal file, con numero e nome, così si vede subito se coincidono.
-- Cambio utensile senza uscire dal lavoro guidato: se la fresa montata non è quella con cui comincia il lavoro compare il pulsante «Cambia ora: T…». Premendolo si apre la finestra «Cambio utensile», che dice cosa togliere e cosa montare; dopo la conferma la macchina misura la fresa da sola e si resta nel lavoro guidato. Non serve più passare dalla pagina Macchina e tornare indietro.
-- Il riquadro si aggiorna da solo quando la macchina segnala un utensile diverso. Quando la fresa giusta è montata lo scrive chiaramente: «La fresa giusta è già montata: puoi andare avanti».
-- Con la macchina scollegata il pulsante «Cambia ora» è disattivato e il riquadro spiega che bisogna collegarla per cambiare l'utensile da lì.
-- Se il file non chiede nessuna fresa il riquadro lo dice. Una nota ricorda che gli altri cambi utensile del file (altre frese, il laser) li chiede la macchina durante il lavoro, quando arrivano.
-- Domanda di avvio più chiara: chiede soltanto se il pezzo è fissato. Se è montato un utensile diverso dalla prima fresa del file, per esempio la sonda dopo lo zero, la domanda dice quale utensile è montato e quale fresa verrà chiesta all'avvio dalla finestra «Cambio utensile».
-- File con frese e laser insieme: un file che monta almeno una fresa e contiene anche tratti laser è trattato come fresatura, con tutti i passi (Grezzo, Origine, Sonda automatica, Opzioni, Avvio). Prima veniva scambiato per un lavoro solo laser. I file solo laser seguono come prima il lavoro guidato del laser.
-- Anteprima e simulazione: il raggio laser si vede solo nei tratti in cui il file accende il laser (tra M321 e M322); nei tratti di fresatura si vede la fresa. Prima, in un file con frese e laser, il laser compariva per tutto il lavoro.
-- STOP ferma anche la simulazione: premendo STOP la simulazione in corso va in pausa, oltre a fermare la macchina.
-- Finestra «Trova lo zero Z»: la parte dell'avvicinamento facoltativo è impaginata in colonne ordinate, con i campi allineati, i quattro pulsanti della stessa larghezza e la destinazione ben leggibile.
+- Libreria frese: ogni fresa del catalogo porta il nome commerciale scritto sulla confezione, con il gambo (1/8″, 4 mm, 6 mm), così si riconosce a colpo d'occhio.
+- Libreria frese, numero personale: a ogni fresa si può dare un proprio numero o sigla per ritrovarla nel proprio parco utensili. È solo un riferimento personale: non cambia il numero T scritto nel file NC.
+- Libreria frese, colonna «Numero personale» nell'elenco e campo nella scheda della fresa e nella finestra di creazione o modifica.
+- Libreria frese, modello 3D: dalla scheda della fresa si apre il modello 3D vero dell'utensile del catalogo, da ruotare e guardare. Mentre arriva compare «Caricamento del modello 3D…»; se manca, il programma lo dice.
+- Regolazioni delle lavorazioni in tre schede: «Regolazioni» con le voci di base, «Cose in più» con le aggiunte facoltative, «Confini e protezioni» con limiti e zone da non toccare. I comandi sono gli stessi di prima, solo ordinati.
+- Scheda «Cose in più»: se la lavorazione non ha aggiunte, la scheda lo scrive invece di restare vuota.
+- Scelta dei contorni dal disegno: il pulsante «Scegli contorni» apre una finestra con il disegno e l'elenco dei contorni chiusi. Passando su una voce il contorno si evidenzia; si spuntano quelli da usare e si conferma. Annullando resta tutto com'era.
+- Anteprima durante la lavorazione, movimento fluido: la fresa nell'anteprima segue la posizione vera della macchina anche dentro una riga lunga. Prima restava ferma fino alla riga successiva e poi saltava, soprattutto nei tratti dritti lunghi.
+- Anteprima durante la lavorazione: il disegno si aggiorna in modo continuo invece che a scatti, circa tre volte al secondo com'era prima.
+- Il materiale tolto e la barra di avanzamento seguono lo stesso punto della fresa, senza anticipare né restare indietro.
+- Se la posizione letta dalla macchina è lontana dal percorso, l'anteprima torna a seguire le righe del file come prima, senza mostrare posizioni inventate.
+- Con il quarto asse l'inseguimento tiene conto anche della rotazione.
 - Testi nuovi nelle cinque lingue: italiano, inglese, tedesco, francese e spagnolo.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
