@@ -2,6 +2,15 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.36 · 23/12/2026
+
+- Due stili nuovi nelle Impostazioni del programma (pulsante con l'ingranaggio, in alto): ora gli stili sono sei.
+- Stile Artico: grigio-blu freddo e riposante, con testi chiari e selezioni azzurre.
+- Stile Mocha: blu-viola scuro e morbido, con testi color lavanda chiaro e selezioni viola.
+- I due stili nuovi valgono per tutto il programma, compresa la pagina CAM, e restano scelti anche dopo la chiusura.
+- I nomi dei due stili sono tradotti in italiano, inglese, tedesco, spagnolo e francese.
+- I quattro stili di prima (Petrolio, Chiaro, Scuro, Schiarito) restano identici.
+
 ## Versione 0.1.35 · 23/12/2026
 
 - Nuova pubblicazione insieme ad ADL CAM 0.4.38: le funzioni sono quelle della 0.1.34, elencate qui sotto.
