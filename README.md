@@ -2,37 +2,32 @@
 
 **Prepara i percorsi CAM e porta il lavoro su Makera Z1 e Z1 Pro dalla stessa finestra.**
 
-Software indipendente di Alberto DevLabs · Versione 0.1.37
+Software indipendente di Alberto DevLabs · Versione 0.1.38
 
 <img src="assets/comune/adl-logo-piccolo.png" alt="Alberto DevLabs" width="160">
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.37 · 24/12/2026
+## Novità della versione 0.1.38 · 24/12/2026
 
-- Libero 4 assi: nuovo modo di lavoro con sedici lavorazioni (tasca, contorno, foratura, filetto, smusso, incisione a V, laser vettore e immagine, rilievo 3D, tasca, contorno, foratura, smusso e filetto 3D, rilievo rotativo) sullo stesso pezzo montato sul quarto asse.
-- Quattro facce del pezzo: Sopra (0°), Sotto (180°), Davanti (270°) e Dietro (90°). Ogni lavorazione ha la sua faccia; il mandrino la porta in alto da solo e la fresa sale prima di ogni giro.
-- Disegni e percorsi si vedono e si scelgono solo sulla loro faccia, con un disegno che mostra quale faccia è in alto.
-- Rilievo 3D e lavorazioni 3D sulle facce: il calcolo vede il modello girato sulla faccia scelta.
-- Laser sulle facce: il laser va a fuoco sulla superficie della faccia e poi il pezzo gira.
-- Faccia ad angolo libero: quinto pulsante «Angolo», con il campo dei gradi, per lavorare a qualsiasi angolo da 0 a 360°.
-- Ripeti a giro: la stessa lavorazione rifatta attorno al pezzo, da 2 copie in su; passo in gradi a scelta, oppure giro intero diviso per il numero di copie.
-- Avvolgi sul tondo: il disegno piano si avvolge attorno al pezzo, che gira mentre la fresa lavora; diametro di avvolgimento a scelta o quello del grezzo.
-- Scanalature attorno al pezzo: un pulsante crea la linea lungo l'asse e la lavorazione ripetuta a giro, poi apre le regolazioni.
-- Nel Libero 4 assi il Rilievo rotativo offre anche «Prepara il grezzo a diametro» e sgrossatura più finitura con due frese diverse.
-- Rilievo rotativo: il modello ora gira nello stesso verso del mandrino. Un pezzo non simmetrico (una statuina, una scritta in rilievo) prima usciva specchiato; ora esce diritto.
-- Libero 3 assi: nell'elenco c'è anche «Rilievo 4 assi», che con una conferma porta il progetto a Libero 4 assi e apre grezzo e origine.
-- Rilievo 3D nel modo libero: stesse voci e stesso calcolo del Rilievo 3D guidato.
-- Lista dei percorsi, modelli di lavorazione: le regolazioni di un percorso si salvano con un nome e si riusano in altri progetti.
-- Lista dei percorsi, gruppi: più percorsi sotto lo stesso nome, da accendere e spegnere insieme.
-- Lista dei percorsi, un file NC per ogni fresa: l'esportazione divide il lavoro in un file per fresa.
-- Lista dei percorsi, riordino per fresa: mette vicini i percorsi con la stessa fresa per fare meno cambi, mostrando il nuovo ordine prima di applicarlo.
-- Lista dei percorsi, scheda del lavoro: foglio con grezzo, origine, percorsi nell'ordine di lavoro, frese e cambi fresa.
-- Lista dei percorsi, unione: i percorsi uguali diventano uno solo con tutti i loro oggetti.
-- Lista dei percorsi, schiera: gli oggetti del percorso ripetuti a righe e colonne, fino a 400 pezzi.
-- Lista dei percorsi, protezione: un percorso protetto non si può modificare né eliminare per sbaglio.
-- Tutte le voci nuove hanno il loro disegno nella finestra e sono tradotte in italiano, inglese, tedesco, spagnolo e francese.
+- Macro della macchina: nella pagina Macchina, dentro «Vai a…», la nuova voce «Macro» coi movimenti pronti. Ogni macro prima alza la fresa e poi si sposta, chiede conferma e parte solo a macchina collegata e ferma.
+- Vai al cambio utensile: porta il mandrino al punto del cambio senza rifare gli zeri.
+- Pulizia: un pulsante solo. Al primo tocco il mandrino va al centro; a ogni tocco dopo il piano va tutto da una parte e poi tutto dall'altra, per pulire davanti e dietro.
+- Carico pezzo: mandrino di lato e piano verso di te, per montare il pezzo comodi. Se il piano va dal lato sbagliato c'è «Carico pezzo: cambia lato».
+- Vai sopra lo zero del pezzo: la fresa sale e si ferma sopra lo zero, senza scendere.
+- Giro del contorno: il mandrino fa il giro dell'ingombro del lavoro aperto, per vedere se sta nel pezzo.
+- Parcheggio: manda il mandrino alla posizione di riposo.
+- Pulsante tuo: scrivi tu i comandi e il nome; prima di mandarli il programma te li fa rileggere.
+- Macro del CAM: nuovo pulsante «Macro» nella barra in alto, coi lavori pronti. Scegli un lavoro: il programma aggiunge le lavorazioni, sceglie da solo le forme giuste e calcola. Poi ogni lavorazione si apre e si regola come le altre.
+- Spiana il pezzo: toglie un velo da tutta la faccia di sopra.
+- Taglia fuori il pezzo: taglia lungo il bordo più grande (o le forme scelte) per tutto lo spessore, lasciando i ponticelli che tengono fermo il pezzo.
+- Fora tutti i cerchi: trova i cerchi del disegno (o quelli scelti) e li fora; con un modello 3D fora i suoi fori.
+- Smussa tutti i bordi: passa la fresa a punta su tutti i bordi chiusi.
+- Sgrossa e finisci: su un modello 3D aggiunge la sgrossatura e la finitura.
+- Salva come macro: ricorda le lavorazioni della lista, con le loro regolazioni, per rifarle su un altro disegno.
+- Guida a pulsanti accesi: in alto nella colonna di destra una striscia dice a che passo sei (da 1 a 6) e che cosa fare; il pulsante da premere è acceso in verde, anche nella barra laterale e dentro gli strumenti. All'inizio chiede da che cosa parti: un file, una forma o un testo. Si spegne con una spunta.
+- Assistente AI nel CAM: nelle impostazioni c'è «Configurazione AI», dove metti la tua chiave. Nel CAM una casella dove scrivi o detti col microfono quello che vuoi fare; l'assistente prepara le lavorazioni e tu le controlli. Non manda mai niente alla macchina.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
