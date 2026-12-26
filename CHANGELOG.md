@@ -2,6 +2,16 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.41 · 26/12/2026
+
+- Progetti pronti: la finestra ha tre colonne, a sinistra i progetti, al centro le misure e il grezzo, a destra «Come viene» con l'anteprima. Il grezzo viene proposto dal progetto scelto e l'anteprima si aggiorna da sola a ogni modifica.
+- Progetti pronti: sotto ogni misura ci sono il valore minimo e massimo ammesso; una misura sbagliata viene spiegata con parole chiare.
+- Progetti pronti: la guida «Passo passo» della finestra è stata riscritta, nelle cinque lingue.
+- Assistente AI: ogni risposta sta in un riquadro solo, senza riquadri uno dentro l'altro, con una barretta rossa di lato; le parole in grassetto si vedono in grassetto, senza asterischi.
+- Assistente AI: a pannello chiuso la riga dove si scrive è più grande e leggibile.
+- Pagina Macchina: i due cursori «Lavoro (avanzamento)» e «Mandrino (giri)» ora sono verticali, color metallo e senza riquadro attorno: rosso il lavoro, azzurro il mandrino, numero grande, pulsanti − e + e «Torna a 100».
+- I cursori si muovono trascinando in su e in giù o con le frecce della tastiera, dal 10 al 200%.
+
 ## Versione 0.1.40 · 25/12/2026
 
 - Allineare usando due fori: si clicca un foro sul disegno da spostare e il foro dove deve andare. Con una seconda coppia il disegno viene anche ruotato.

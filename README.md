@@ -2,77 +2,22 @@
 
 **Prepara i percorsi CAM e porta il lavoro su Makera Z1 e Z1 Pro dalla stessa finestra.**
 
-Software indipendente di Alberto DevLabs · Versione 0.1.40
+Software indipendente di Alberto DevLabs · Versione 0.1.41
 
 <img src="assets/comune/adl-logo-piccolo.png" alt="Alberto DevLabs" width="160">
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.40 · 25/12/2026
+## Novità della versione 0.1.41 · 26/12/2026
 
-- Allineare usando due fori: si clicca un foro sul disegno da spostare e il foro dove deve andare. Con una seconda coppia il disegno viene anche ruotato.
-- Allineare due oggetti con dei punti: una coppia sposta, due spostano e ruotano, tre o più correggono anche scala e storto. Viene mostrato l'errore che resta.
-- Lato sotto allineato da solo al lato sopra: cerca fori e piazzole tonde dei due lati e i fori del file di foratura, sposta e ruota il lato sotto finché combaciano e dice l'errore che resta. Se non trova una corrispondenza sicura non tocca niente e lo dice.
-- Avviso dove la fresa non passa: dopo aver creato i percorsi segna in rosso i punti dove due piste sono più vicine del taglio della fresa più fine del rame, e cerchia i fori che nessuna lavorazione fa.
-- Fresa giusta trovata da sola: misura il punto più stretto tra due pezzi di rame, dice quante volte capita e propone la fresa più larga che isola tutta la scheda. «Trova adesso e usala per il rame» la mette come fresa del rame. Cerca tra gli «Utensili posseduti»; se l'elenco è vuoto, tra tutte le frese.
-- Frese più fini solo dove serve: dove la fresa del rame non passa aggiunge un passaggio a metà strada con una fresa più fine, solo in quei punti. Si sceglie quante frese in più usare al massimo (da 1 a 3). Dice quanta strada resta dove nemmeno le fini passano.
-- Avviso se resta del rame: segna in rosso dove la pulizia doveva togliere il rame e nessuna fresa arriva. Le macchie più piccole della misura scelta non contano.
-- «Controlla adesso i percorsi che ci sono» fa i controlli senza ricreare i percorsi.
-- Pulizia delle strisce rimaste tra le passate: cerca i baffi di rame rimasti tra un giro e l'altro e aggiunge un percorso che passa solo lì, con la stessa fresa. Le strisce più piccole della misura scelta non contano.
-- Metodi di pulizia del rame a scelta: a giri dal bordo, a giri dal centro in fuori, a righe, incrociato, oppure «Prova tutti e tieni il primo che riesce», che tiene il metodo che lascia meno rame.
-- Laser sul quarto asse: il disegno scelto viene avvolto sul tondo e inciso o riempito col laser mentre il pezzo gira. Il controllo dice quanti gradi del giro occupa il disegno e la quota di fuoco.
-- Scritte avvolte sul cilindro: scritte e disegni vengono avvolti attorno al tondo e incisi con la fresa, sulla linea oppure con la fresa a V. Il controllo dice la quota del fondo dell'incisione.
-- Lavorazione di anelli: l'anello sta su una spina nel quarto asse; il motivo scelto si ripete a passi uguali su tutto il giro, così l'incisione chiude senza giunta. Il motivo si adatta al passo o alla larghezza dell'anello, quello che arriva prima. Lo sviluppo del cilindro mostra tutte le ripetizioni prima di creare la lavorazione.
-- Controllo delle regole della scheda: tredici controlli sulla faccia aperta, ognuno col suo minimo in mm e il suo interruttore (pista, distanza tra rame e rame, rame dal bordo, anello attorno al foro, spazi più stretti della fresa, fori, asole, serigrafia, maschera). Per ogni errore: il punto, il valore trovato e il minimo. Un clic su una riga porta la vista sul punto; gli errori restano cerchiati in rosso.
-- Piste collegate tra i due lati: nelle schede a due lati i pezzi di rame uniti da un foro passante prendono lo stesso colore e lo stesso numero di rete. I pezzi che nessun foro tocca restano in grigio.
-- Sformo sul rilievo: le pareti non sono mai più ripide dell'angolo scelto. Si aggiunge materiale ai piedi delle pareti, non se ne toglie mai. Spegnendo, le lavorazioni tornano sul modello di prima.
-- Rilievo anche sul retro: unisce due rilievi in un pezzo solo, controlla lo spessore più piccolo che resta, copia le lavorazioni sulla «Faccia sotto» e dice i passi per girare il pezzo.
-- Rilievo sul retro, zone sottili: quando i due rilievi non si possono unire, le zone dove lo spessore è sotto il minimo vengono segnate in rosso sul disegno, con la percentuale della superficie. I segni spariscono al controllo seguente o spegnendo la funzione.
-- Griglia della sonda fatta dalla scheda: si scelgono colonne e righe sul bordo della scheda; i punti evitano i fori e, se si può, stanno sul rame. Le posizioni X e Y si copiano negli appunti.
-- Maschera tolta col laser: il laser apre le piazzole nella maschera al posto della fresa, con potenza, velocità e passate sue.
-- Lavoro guidato in più tempi: 1) piste; 2) piazzole, fori e bordo dopo aver steso la maschera a mano; 3) serigrafia col laser. Per ogni tempo dice i passi da fare a mano; «Prepara questo tempo» lascia accesi solo i suoi percorsi.
-- Zone vietate: si segnano le staffe con la loro altezza. Dopo il calcolo una finestra dice se un percorso passa in una zona più in basso della staffa; i tratti restano in rosso. A scelta gli spostamenti rapidi vengono alzati sopra la staffa. Spento, il file è quello di prima.
-- Cava a T: prima la cava dritta con la fresa piana, poi la fresa a T entra dal bordo del grezzo o da un foro d'ingresso, lavora di lato ed esce da dove è entrata, senza mai salire dentro la cava. Le misure vengono controllate prima di creare le lavorazioni.
-- Pezzo a due facce: aggiunge i fori per le spine di riferimento e la loro lavorazione, accende la faccia sotto, specchia a comando i disegni scelti e dice i passi per girare il pezzo.
-- Pezzo a due facce, lavorazioni: con «Copia anche le lavorazioni sulla faccia sotto» acceso, le lavorazioni della faccia sopra fatte sui disegni specchiati vengono copiate sulla faccia sotto, già collegate alle copie specchiate. Quelle che usano anche altri disegni non vengono copiate e lo si dice.
-- Appoggia sul modello 3D: una tasca, un contorno o un'incisione 2D segue la superficie del modello che sta sotto. Dove il disegno esce dal modello la lavorazione resta alla quota del piano di partenza e lo si dice. Conta il centro della fresa.
-- Modello a fette: un modello alto viene tagliato in fette spesse quanto il materiale, messe in fila, con le spine di riferimento a scelta. Ogni fetta è un modello da lavorare.
-- Srotola e riavvolgi: un modello tondo del quarto asse si apre in piano per disegnarci sopra; un modello piano si riavvolge sul tondo. Serve un progetto del quarto asse.
-- Fogli del progetto: lo stesso progetto tiene più fogli, ognuno col suo grezzo, materiale, disegni e lavorazioni. Si lavora un foglio alla volta; il file NC è quello del foglio in lavoro.
-- Lavoro più grande del piano: il disegno viene diviso in riprese, ognuna in un foglio, con i fori per due spine che rimettono il pezzo al posto giusto. La finestra dice che cosa fare a mano a ogni ripresa. Le lavorazioni si aggiungono in ogni foglio.
-- Urto di mandrino e pinza: dopo il calcolo dice dove la pinza o il naso del mandrino entrerebbero nel materiale e di quanto. Non cambia il file NC. Le misure di pinza e mandrino si scrivono nella finestra.
-- Modanatura: si scelgono una guida e un profilo disegnato di fianco; il profilo viene fatto scorrere lungo la guida. Nascono una sgrossatura con la fresa piana e una finitura con la fresa sferica. Il controllo dice larghezza, profondità, lunghezza e numero di passate.
-- Intaglio da schizzo: da una foto o da un modello il programma tira fuori i tratti e crea un disegno con la sua incisione a V. Il controllo dice quanti tratti e quanti millimetri da incidere.
-- Deforma: disegni e scritte si deformano tirando 4 angoli, una griglia di 16 punti o un arco sopra e sotto. Se gli angoli si incrociano il programma lo dice e non crea niente. Le immagini non si deformano.
-- Stampa e taglia: si danno due segni nel disegno e dove stanno davvero sulla macchina; i disegni vengono spostati e girati perché il taglio cada sulla stampa. Il controllo dice spostamento, rotazione e differenza fra i segni.
-- Anteprima della bruciatura: dopo «Calcola i percorsi» mostra il pezzo visto dall'alto, più scuro dove il laser passa più forte, più lento o più volte. I numeri del materiale sono un punto di partenza da aggiustare con un pezzo di prova. Non cambia né il progetto né il file NC.
-- Controllo della scheda fresata: dopo «Crea i percorsi della faccia» mostra il rame che resterà e cerca corti, piste interrotte, strettoie e schegge. I punti trovati si possono segnare in rosso sul disegno; non entrano mai nei percorsi.
-- Aggiorna da file: quando il disegno cambia, «Rileggi e confronta» dice che cosa è cambiato (pezzi uguali, cambiati, nuovi, tolti, ingombro, lavorazioni da ricalcolare) e «Aggiorna il progetto» mette il disegno nuovo al posto del vecchio con la stessa posizione, rotazione e scala. Le lavorazioni restano. Vale per SVG e DXF.
-- Foto per posizionare il disegno: si apre una foto del pezzo fissato (da file o dalla webcam del computer), si segnano quattro punti di cui si conoscono X e Y, e la foto raddrizzata va sotto i disegni come sfondo in scala. Lo sfondo non entra nelle lavorazioni. La precisione dipende dalla foto: prima di tagliare si verifica sulla macchina.
-- Comandi da riga: il programma calcola un progetto salvato e scrive il file NC senza aprire la finestra (`--cam-calcola`), oppure ne elenca lavorazioni e frese (`--cam-elenca`). La finestra prepara il comando da copiare. Il comando non si collega alla macchina e non invia niente.
-- L'assistente usa tutto il CAM: imposta il progetto, disegna forme e scritte, sposta, ruota, scala e copia gli oggetti, aggiunge e regola le lavorazioni, calcola, legge il risultato, usa le macro e apre gli strumenti del menu di sinistra, dove legge la finestra, scrive nei campi e preme i pulsanti come farebbe la persona.
-- Non manda mai niente alla macchina, non la collega, non la avvia e non tocca la chiave API: quei pulsanti li preme solo la persona. Per salvare fa comparire «Salva con nome» e il file lo sceglie la persona.
-- Il pannello ha tre altezze, scelte coi tre pulsanti a destra della riga: chiuso (solo la riga dove si scrive), basso (poche righe di risposta), alto (circa un terzo dell'altezza). La vista resta sempre visibile.
-- Rilievo con l'AI: con una foto nel progetto, chiedendo per esempio «guarda la foto e fammi il rilievo», l'assistente guarda l'immagine, propone altezza, base, inverti, contrasto e sfumatura, compila la finestra «Rilievo da immagine», fa l'anteprima e crea il modello 3D. Una copia rimpicciolita della foto viene mandata al servizio AI.
-- Progetti pronti: nove progetti (targhetta col nome, sottobicchiere, scatolina a incastri, cornice, rosone, portachiavi, insegna, cupola, onde). Si scrivono le misure e la scritta, «Prepara e controlla» mostra il progetto dentro il grezzo e «Crea nel progetto» aggiunge disegni e lavorazioni con le frese di partenza. I tagli del contorno scendono per tutto lo spessore: fissa il pezzo o aggiungi i ponticelli.
-- Disponi i pezzi sul foglio: i disegni scelti, con le copie volute, vengono sistemati sul foglio rispettando distanza fra i pezzi, margine dal bordo e rotazioni ammesse. Il controllo dice quanti pezzi stanno e quanto foglio è usato.
-- Avanzamento dalla simulazione: dopo il calcolo, la velocità di avanzamento viene alzata dove la fresa lavora poco materiale e abbassata dove ne lavora molto, fra un minimo e un massimo scelti. Spento, il file NC è quello di prima. Vale per i tratti dritti a tre assi.
-- Frese: il modello 3D ruotabile ha il rivestimento della fresa vera (iridescente, dorato, collare blu), come nell'immagine della scheda; prima era tutto grigio.
-- Frese: la stessa fresa col suo rivestimento si vede nella scheda, nel modello ruotabile, nella simulazione e sul mandrino.
-- Libreria utensili: sotto il nome di ogni fresa c'è la riga che distingue le varianti, per esempio «30° · Punta Ø 0,2 mm».
-- Scheda tecnica della fresa più completa: angolo totale, semiangolo, diametro della punta, raggio dello spigolo e rivestimento.
-- Frese a spirale 3,175 × 42 e 3,175 × 25: il modello 3D ha la lunghezza totale del catalogo (65 e 45 mm).
-- Dopo «Salva con nome» il titolo mostra il nome del file salvato, non più «Senza nome».
-- Pagina Macchina: due cursori affiancati al posto della manopola, «Lavoro (avanzamento)» e «Mandrino (giri)», dal 10 al 200%, ognuno con numero grande, pulsanti − e + e «Torna a 100».
-- I cursori mostrano sempre il valore dichiarato dalla macchina, lo stesso delle finestrelle «Avanzamento» e «Mandrino»; sotto il cursore del mandrino si leggono i giri al minuto.
-- Calo dei giri: l'indicatore è verde con «OK» quando il mandrino tiene i giri, giallo dal 10% e rosso dal 30%.
-- Morsa a basso profilo: tre appoggi col disegno, «Pezzo sopra» (sui dentini), «Pezzo sotto» (sulla base) e «Su uno spessore».
-- Morsa a basso profilo: la ganascia mobile si chiude da sola su ogni pezzo nuovo, anche dopo «A filo · apri mobile» o una regolazione a mano.
-- «Correggi l'utensile indicato…» cambia solo il numero dell'utensile: la finestra ora lo dice, chiede conferma e mostra la lunghezza che resta.
-- Dopo la correzione il riquadro Utensile mostra la lunghezza in rosso con «non misurata».
-- Finché la lunghezza non viene misurata («Calibra» o «Cambia utensile…») il programma non avvia il lavoro, non prende lo zero Z, non fa la sonda Z e non fa il livellamento, e spiega perché.
-- Il segno di lunghezza non misurata resta anche chiudendo e riaprendo il programma; si toglie quando la macchina misura.
+- Progetti pronti: la finestra ha tre colonne, a sinistra i progetti, al centro le misure e il grezzo, a destra «Come viene» con l'anteprima. Il grezzo viene proposto dal progetto scelto e l'anteprima si aggiorna da sola a ogni modifica.
+- Progetti pronti: sotto ogni misura ci sono il valore minimo e massimo ammesso; una misura sbagliata viene spiegata con parole chiare.
+- Progetti pronti: la guida «Passo passo» della finestra è stata riscritta, nelle cinque lingue.
+- Assistente AI: ogni risposta sta in un riquadro solo, senza riquadri uno dentro l'altro, con una barretta rossa di lato; le parole in grassetto si vedono in grassetto, senza asterischi.
+- Assistente AI: a pannello chiuso la riga dove si scrive è più grande e leggibile.
+- Pagina Macchina: i due cursori «Lavoro (avanzamento)» e «Mandrino (giri)» ora sono verticali, color metallo e senza riquadro attorno: rosso il lavoro, azzurro il mandrino, numero grande, pulsanti − e + e «Torna a 100».
+- I cursori si muovono trascinando in su e in giù o con le frecce della tastiera, dal 10 al 200%.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
@@ -106,7 +51,10 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 | Smusso 3D | sì | 11 |
 | Laser immagine | sì | 14 |
 | PCB | sì | 10 |
-| **Totale** | **17 lavorazioni** | **226** |
+| Spianatura | sì | — |
+| **Totale** | **18 lavorazioni** | **226** |
+
+Nel totale non sono contate le altre cose in più per le schede e quelle per fori, laser e tagli, elencate più sotto, né le 12 «Altre finiture» del Rilievo 3D. Il PCB si divide in tre lavorazioni: isolamento del rame, fori e contorno della scheda.
 
 ### Contorno 2D
 
@@ -280,6 +228,9 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 - Finitura, qualità: angolo scelto da solo
 - Finitura, qualità: confine dove la fresa tocca
 - Finitura, qualità: si alza tra una riga e l'altra
+- Altre finiture a scelta (12): righe parallele, quota costante, ripido e piano, Pencil (angoli e gole), cresta costante, radiale, circolare concentrica, spirale proiettata, righe incrociate, elicoidale continua, tra curve e superfici guida, combinata per pendenza, piani orizzontali
+- Sformo sul rilievo: pareti mai più ripide dell'angolo scelto
+- Rilievo anche sul retro: due rilievi uniti in un pezzo, con le lavorazioni copiate sulla «Faccia sotto»
 
 ### Rilievo rotativo
 
@@ -424,11 +375,11 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 - **«Passo passo»** in cima a ogni finestra delle regolazioni: cinque righe col disegno che dicono cosa fare per quella lavorazione.
 - **Macro del CAM**: lavori pronti (spiana il pezzo, taglia fuori il pezzo, fora tutti i cerchi, smussa tutti i bordi, sgrossa e finisci) e «Salva come macro».
 - **Assistente AI**: scrivi o detti quello che vuoi fare; prepara le lavorazioni, spiega i passi e rifiuta i valori fuori misura. Non manda niente alla macchina.
-- **Codici da incidere**: QR, Data Matrix, Aztec, PDF417 e codici a barre, per il laser, l'incisione o il rame di una scheda.
+- **Codici da incidere**: 14 tipi (QR, Data Matrix, Aztec, PDF417, Code 128, Code 39, Code 93, EAN-13, EAN-8, UPC-A, UPC-E, ITF, Codabar, Telepen), per il laser, l'incisione o il rame di una scheda.
 - **Copie con dati che cambiano**: numeri di serie, date e righe di un elenco su ogni copia, in una scritta o in un codice.
 - **Lettura dei progetti Makera Studio** (MKS e MKC, anche storici): grezzo, modelli, facce scelte, frese e lavorazioni riconosciute; i dati originali restano conservati.
 - **Cicli automatici**: si scelgono le geometrie, si fanno gruppi ed esclusioni, si trascinano le ricette e si vede l'anteprima NC separata.
-- **Libreria utensili**: «Le mie frese» distinta dal catalogo completo, modelli 3D ruotabili delle famiglie di frese, scheda tecnica, immagini di 31 frese del catalogo, parametri di taglio per materiale, trasferimento in JSON.
+- **Libreria utensili**: «Le mie frese» distinta dal catalogo completo, 129 frese in 16 gruppi, 16 materiali in 6 famiglie, 1896 valori di taglio, modelli 3D ruotabili di 13 famiglie di frese col rivestimento vero, scheda tecnica, immagini delle frese del catalogo, parametri di taglio per materiale, trasferimento in JSON.
 - **Controllo del file NC finale**: i sovrametalli si misurano sul programma vero, con la forma reale della fresa; la verifica di un NC produce il certificato.
 - **Simulazione**: asportazione del materiale, fresa 3D completa con tagliente, gambo e attacco, velocità regolabile, anteprime dei materiali e dei grezzi.
 - **Disegno 2D**: forme, testi modificabili, operazioni tra forme, espressioni numeriche, modifica parametrica; importazione SVG, DXF, PDF ed EPS con livelli, colori e blocchi.
@@ -436,17 +387,20 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 - **Rilievi e modelli**: composizione dei rilievi, cavità dal rilievo, mappe di altezza e pendenza, sezioni XY/XZ/YZ, misure sui modelli, diagnosi della mesh.
 - **Intarsi e incastri**, **PCB fronte-retro** con pulizia selettiva e mappe superficiali, **editor dei percorsi** per laser, più utensili, sequenze miste e tratti rotativi XYZ+A.
 - **Postprocessor e profili NC modificabili**, macro prima e dopo le lavorazioni, importazione di un NC come vettori modificabili ed esportazione SVG e DXF.
+- **Altri strumenti del menu**: raccordo superiore, sbavatura dei bordi 3D, prismi rialzati, tastatura e misure, operazione NC esterna, fresatura e laser a fasi.
+- **Strumenti della lista delle lavorazioni**: modelli di lavorazione, gruppi, un file NC per ogni fresa, riordino per fare meno cambi fresa, scheda del lavoro, unisci, schiera, proteggi.
 - **Profilo Makera Z1 / Z1 Pro** con i limiti dichiarati dalla macchina; i limiti manuali più restrittivi restano.
-- **Interfaccia** in cinque lingue (italiano, inglese, tedesco, francese, spagnolo), quattro stili (Petrolio, Chiaro, Scuro, Schiarito), guida integrata.
+- **Interfaccia** in cinque lingue (italiano, inglese, tedesco, francese, spagnolo), sei stili di colore (Petrolio, Chiaro, Scuro, Schiarito, Artico, Mocha), guida integrata.
 - **Aggiornamenti**: controllo automatico ogni 30 minuti, novità della versione, scaricamento con avanzamento, installazione e riavvio dal programma.
 
 Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libero e le lavorazioni libere a 3 e 4 assi.
 
 ## Sulla macchina: cosa offre il controllo
 
-- **Collegamento in Wi-Fi** alla Makera Z1 / Z1 Pro, collegamento rapido all'ultima macchina con ricerca di ripiego, potenza del segnale (RSSI).
+- **Collegamento in Wi-Fi** alla Makera Z1 / Z1 Pro, collegamento rapido all'ultima macchina con ricerca di ripiego, potenza del segnale (RSSI); **Wi-Fi via Bluetooth** per dare rete e password a una macchina non ancora collegata; **Rinomina la macchina**.
 - **Pagina Macchina** compatta anche sui portatili: quattro coordinate, movimento X/Y e A/Z affiancati, frese in una riga, console richiudibile.
-- **Due cursori della velocità**, uno per il lavoro (avanzamento) e uno per il mandrino (giri), dal 10 al 200%, collegati ai valori dichiarati dalla macchina.
+- **Macro della macchina**: cambio utensile, pulizia, carico del pezzo, carico di lato, zero, contorno, parcheggio e «Pulsante tuo».
+- **Due cursori verticali della velocità**, uno per il lavoro (avanzamento) e uno per il mandrino (giri), dal 10 al 200%, collegati ai valori dichiarati dalla macchina.
 - **Mandrino, laser e utensile** con barre dinamiche: pilotaggio del motore, calo dei giri, temperatura del mandrino; cambio utensile con il modello 3D della fresa.
 - **Allestimento in 3D** con i pezzi veri: piano sacrificale in MDF, staffa L (Anchor1) da 5 o 10 mm, morsa a basso profilo con ganasce che si chiudono sul grezzo, 4° asse, morsetti laterali e staffe dall'alto che si agganciano ai fori del piano e vanno a battuta sul pezzo, letto sottovuoto, CoinVise per monete e dischi con appoggio sotto o sopra.
 - **Lavorazione guidata** passo per passo: grezzo e fissaggio, origine (anche con la sonda 3D o come nel CAM), sonda automatica, opzioni, avvio; controllo facoltativo con il laser rosso del giro attorno al lavoro.
@@ -454,7 +408,7 @@ Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libe
 - **Sonda 3D e sonda a filo** con avvicinamento facoltativo dal riferimento e dalle misure del pezzo, punto di partenza dentro il pezzo, riepilogo dell'ultima tastatura con i dati del firmware.
 - **Diagnostica**: uscite e ingressi in tempo reale, prova guidata dei finecorsa, accessori installati.
 - **Archivio file** sulla scheda della macchina, apertura dei progetti Makera tramite il loro NC, **aggiornamento del firmware**, **parametri** consultabili anche senza collegamento, **telecamera**.
-- **Chiudi NC protetto**, avvisi chiari quando un progetto e il suo NC non si associano, cinque lingue e quattro stili.
+- **Chiudi NC protetto**, avvisi chiari quando un progetto e il suo NC non si associano, cinque lingue e sei stili di colore.
 <!-- inpiu:fine -->
 
 ## A chi serve
@@ -573,9 +527,12 @@ MillDeck.exe --certifica progetto.adlcam risultato.nc
 MillDeck.exe --verifica progetto.adlcam esterno.nc [frese.json]
 MillDeck.exe --confronta primo.nc secondo.nc
 MillDeck.exe --apri disegno.svg
+MillDeck.exe --cam-calcola progetto.adlcam --nc risultato.nc [--rapporto rapporto.json] [--faccia sopra|sotto] [--foglio nome] [--lingua it|en|de|fr|es] [--avvisi-errore]
+MillDeck.exe --cam-elenca progetto.adlcam [--rapporto rapporto.json] [--lingua it]
+MillDeck.exe --cam-aiuto
 ```
 
-`--calcola` scrive il file NC; `--certifica` e `--verifica` producono un rapporto JSON; `--confronta` produce un confronto testuale; `--apri` restituisce in JSON i contorni di un disegno supportato. Le parentesi quadre indicano argomenti facoltativi.
+`--calcola` scrive il file NC; `--certifica` e `--verifica` producono un rapporto JSON; `--confronta` produce un confronto testuale; `--apri` restituisce in JSON i contorni di un disegno supportato; `--cam-calcola` calcola un progetto salvato e scrive il file NC, `--cam-elenca` ne elenca lavorazioni e frese, `--cam-aiuto` (o `--aiuto`) mostra l'aiuto. Nessun comando si collega alla macchina. Le parentesi quadre indicano argomenti facoltativi.
 
 ## Progetti, dati e limiti
 
