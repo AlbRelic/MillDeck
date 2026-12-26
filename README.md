@@ -2,22 +2,33 @@
 
 **Prepara i percorsi CAM e porta il lavoro su Makera Z1 e Z1 Pro dalla stessa finestra.**
 
-Software indipendente di Alberto DevLabs · Versione 0.1.41
+Software indipendente di Alberto DevLabs · Versione 0.1.42
 
 <img src="assets/comune/adl-logo-piccolo.png" alt="Alberto DevLabs" width="160">
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.41 · 26/12/2026
+## Novità della versione 0.1.42 · 26/12/2026
 
-- Progetti pronti: la finestra ha tre colonne, a sinistra i progetti, al centro le misure e il grezzo, a destra «Come viene» con l'anteprima. Il grezzo viene proposto dal progetto scelto e l'anteprima si aggiorna da sola a ogni modifica.
-- Progetti pronti: sotto ogni misura ci sono il valore minimo e massimo ammesso; una misura sbagliata viene spiegata con parole chiare.
-- Progetti pronti: la guida «Passo passo» della finestra è stata riscritta, nelle cinque lingue.
-- Assistente AI: ogni risposta sta in un riquadro solo, senza riquadri uno dentro l'altro, con una barretta rossa di lato; le parole in grassetto si vedono in grassetto, senza asterischi.
-- Assistente AI: a pannello chiuso la riga dove si scrive è più grande e leggibile.
-- Pagina Macchina: i due cursori «Lavoro (avanzamento)» e «Mandrino (giri)» ora sono verticali, color metallo e senza riquadro attorno: rosso il lavoro, azzurro il mandrino, numero grande, pulsanti − e + e «Torna a 100».
-- I cursori si muovono trascinando in su e in giù o con le frecce della tastiera, dal 10 al 200%.
+- Progetti recenti: all'avvio, nella finestra della scelta del lavoro, ci sono gli ultimi 10 progetti aperti o salvati; un clic li riapre. Un progetto che non c'è più viene tolto dall'elenco.
+- Salvataggio automatico: ogni 2 minuti il lavoro non salvato viene copiato a parte. Se il programma si chiude senza salvare, alla riapertura chiede se riprenderlo o scartare la copia.
+- Notifiche: la campanella in alto conta gli avvisi non letti e apre l'elenco degli avvisi di questa sessione, con «Mostra tutte» e «Svuota l'elenco».
+- Livelli del disegno: nell'elenco «Oggetti» gli oggetti sono raggruppati per livello. Dalla riga del livello si cambiano nome (doppio clic), colore nella vista e visibilità di tutto il livello.
+- «Sposta nel livello…» porta gli oggetti scelti in un livello esistente o in uno nuovo.
+- Centra su un altro oggetto: nel comando Sposta si scelgono gli oggetti da spostare, si preme «Centra su un altro oggetto» e poi si sceglie, nella vista o nell'elenco, l'oggetto su cui centrarli.
+- Misure in cm e m: nei campi in millimetri si può scrivere 2cm (20 mm) o 0,5m (500 mm), anche dentro le espressioni come 1m-20cm.
+- PCB da pacchetto ZIP: nella finestra PCB si può scegliere lo ZIP coi file Gerber ed Excellon; tutti i livelli si aprono insieme coi ruoli riconosciuti dal nome. Si leggono anche le cartelle dentro lo ZIP e i fori salvati come .txt.
+- Libreria in una cartella condivisa: nella finestra delle frese, «Cartella condivisa…» sceglie una cartella di OneDrive, Google Drive o Dropbox; frese, materiali e «Le mie frese» si salvano lì e sugli altri computer si sceglie la stessa cartella.
+- Se due computer cambiano la libreria condivisa insieme, il programma non sovrascrive niente: chiede se tenere quella di questo computer o quella dell'altro.
+- Se nella cartella scelta c'è già una libreria di un altro computer si usa quella, e la libreria di prima di questo computer viene messa da parte. «Solo su questo computer» torna alla libreria locale.
+- Collegamento col cavo USB: la Z1 collegata col cavo compare in «Cerca macchine» come «Z1 · USB» e si collega come in Wi-Fi. Serve il driver USB installato da Makera Studio.
+- Collegamento in seriale: le porte COM del computer compaiono in «Cerca macchine» e la macchina si collega anche da lì (115200).
+- Ricollegamento automatico: se la linea cade durante il lavoro il programma riprova da solo fino a 5 volte, ogni 3 secondi, e dice a che tentativo è. Si spegne con «Ricollega da solo se cade la linea».
+- Uscita esterna automatica nella lavorazione guidata: l'accessorio collegato all'uscita esterna si accende e si spegne insieme al mandrino.
+- Avviso di manutenzione dopo 50 ore di lavoro: le ore si leggono dalla macchina; nella finestra «Manutenzione fatta» azzera il conto, «Ricordamelo più tardi» lo rimanda.
+- Nella pagina Macchina compaiono le ore di lavoro della macchina e quante ne mancano alla prossima manutenzione.
+- La telecamera resta disponibile solo col collegamento Wi-Fi; col cavo USB o in seriale il programma lo dice.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
@@ -389,6 +400,12 @@ Nel totale non sono contate le altre cose in più per le schede e quelle per for
 - **Postprocessor e profili NC modificabili**, macro prima e dopo le lavorazioni, importazione di un NC come vettori modificabili ed esportazione SVG e DXF.
 - **Altri strumenti del menu**: raccordo superiore, sbavatura dei bordi 3D, prismi rialzati, tastatura e misure, operazione NC esterna, fresatura e laser a fasi.
 - **Strumenti della lista delle lavorazioni**: modelli di lavorazione, gruppi, un file NC per ogni fresa, riordino per fare meno cambi fresa, scheda del lavoro, unisci, schiera, proteggi.
+- **Progetti di tutti i giorni**: elenco dei progetti recenti all'avvio; salvataggio automatico ogni 2 minuti del lavoro non salvato, che si può riprendere alla riapertura se il programma si è chiuso senza salvare; campanella delle notifiche per rileggere gli avvisi.
+- **Livelli del disegno**: nell'elenco «Oggetti» gli oggetti sono raggruppati per livello, con nome, colore, occhio per nascondere o mostrare il livello intero e «Sposta nel livello…».
+- **Centra su un altro oggetto**: si scelgono gli oggetti da spostare, poi quello su cui centrarli.
+- **Misure anche in cm e m** nei campi in millimetri: 2cm diventa 20 mm, 0,5m diventa 500 mm, anche dentro le espressioni.
+- **PCB da pacchetto ZIP**: si sceglie lo ZIP dei file Gerber ed Excellon e tutti i livelli si aprono insieme, coi ruoli riconosciuti dal nome.
+- **Libreria in una cartella condivisa** (OneDrive, Google Drive, Dropbox): frese, materiali e «Le mie frese» uguali su più computer; se due computer la cambiano insieme il programma lo dice e chiede quale tenere.
 - **Profilo Makera Z1 / Z1 Pro** con i limiti dichiarati dalla macchina; i limiti manuali più restrittivi restano.
 - **Interfaccia** in cinque lingue (italiano, inglese, tedesco, francese, spagnolo), sei stili di colore (Petrolio, Chiaro, Scuro, Schiarito, Artico, Mocha), guida integrata.
 - **Aggiornamenti**: controllo automatico ogni 30 minuti, novità della versione, scaricamento con avanzamento, installazione e riavvio dal programma.
@@ -397,7 +414,7 @@ Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libe
 
 ## Sulla macchina: cosa offre il controllo
 
-- **Collegamento in Wi-Fi** alla Makera Z1 / Z1 Pro, collegamento rapido all'ultima macchina con ricerca di ripiego, potenza del segnale (RSSI); **Wi-Fi via Bluetooth** per dare rete e password a una macchina non ancora collegata; **Rinomina la macchina**.
+- **Collegamento in Wi-Fi, col cavo USB o in seriale** alla Makera Z1 / Z1 Pro, **ricollegamento automatico** se la linea cade (fino a 5 tentativi), collegamento rapido all'ultima macchina con ricerca di ripiego, potenza del segnale (RSSI); **Wi-Fi via Bluetooth** per dare rete e password a una macchina non ancora collegata; **Rinomina la macchina**.
 - **Pagina Macchina** compatta anche sui portatili: quattro coordinate, movimento X/Y e A/Z affiancati, frese in una riga, console richiudibile.
 - **Macro della macchina**: cambio utensile, pulizia, carico del pezzo, carico di lato, zero, contorno, parcheggio e «Pulsante tuo».
 - **Due cursori verticali della velocità**, uno per il lavoro (avanzamento) e uno per il mandrino (giri), dal 10 al 200%, collegati ai valori dichiarati dalla macchina.
@@ -406,6 +423,8 @@ Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libe
 - **Lavorazione guidata** passo per passo: grezzo e fissaggio, origine (anche con la sonda 3D o come nel CAM), sonda automatica, opzioni, avvio; controllo facoltativo con il laser rosso del giro attorno al lavoro.
 - **Simulazione del file NC** con asportazione sul grezzo, fresa 3D che gira, barra collegata alla riga in esecuzione; archi G17, G18 e G19 e quarto asse letti correttamente.
 - **Sonda 3D e sonda a filo** con avvicinamento facoltativo dal riferimento e dalle misure del pezzo, punto di partenza dentro il pezzo, riepilogo dell'ultima tastatura con i dati del firmware.
+- **Uscita esterna automatica** nella lavorazione guidata: l'accessorio collegato all'uscita esterna si accende e si spegne col mandrino.
+- **Avviso di manutenzione** dopo 50 ore di lavoro della macchina, lette dalla macchina stessa, con «Manutenzione fatta» e «Ricordamelo più tardi».
 - **Diagnostica**: uscite e ingressi in tempo reale, prova guidata dei finecorsa, accessori installati.
 - **Archivio file** sulla scheda della macchina, apertura dei progetti Makera tramite il loro NC, **aggiornamento del firmware**, **parametri** consultabili anche senza collegamento, **telecamera**.
 - **Chiudi NC protetto**, avvisi chiari quando un progetto e il suo NC non si associano, cinque lingue e sei stili di colore.
