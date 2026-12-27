@@ -2,27 +2,17 @@
 
 **Prepara i percorsi CAM e porta il lavoro su Makera Z1 e Z1 Pro dalla stessa finestra.**
 
-Software indipendente di Alberto DevLabs · Versione 0.1.43
+Software indipendente di Alberto DevLabs · Versione 0.1.44
 
 <img src="assets/comune/adl-logo-piccolo.png" alt="Alberto DevLabs" width="160">
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.43 · 27/12/2026
+## Novità della versione 0.1.44 · 27/12/2026
 
-- Assistente AI: nella Configurazione AI si sceglie il servizio (Claude, ChatGPT, Grok, DeepSeek oppure «Altro compatibile», per esempio un modello locale con Ollama). Ogni servizio ricorda la sua chiave, il suo modello e il suo indirizzo.
-- Assistente AI: la tendina «Modello» legge l'elenco dei modelli direttamente dal servizio; c'è anche «Scrivi a mano…» e «Aggiorna elenco».
-- Assistente AI: «Prova collegamento» dice subito se funziona o il motivo (chiave, credito, indirizzo, modello, rete); sotto la chiave compare il collegamento «Dove crearla».
-- Controllo automatico: quando l'assistente cambia percorsi o valori, il programma ricalcola e legge il certificato di precisione; se qualcosa non va lo scrive in rosso nel pannello dell'assistente.
-- Barra in alto: nuovo riquadro «File aperto» con separatore rosso, il nome del progetto si legge meglio; il pallino arancione indica modifiche non salvate.
-- Libero 4 assi: nuove icone 3D per scegliere la faccia da lavorare (Sopra, Sotto, Davanti, Dietro, Angolo), con la faccia scelta in rosso e la freccia della rotazione.
-- Pulsante «Wiki Makera» per aprire la documentazione ufficiale della macchina.
-- Nuova macro «Vai a X Y»: porta la macchina al punto scritto, alzando prima la fresa.
-- Tolto il comando «Allinea telecamera».
-- Manuale: chiarito che «Monta e calibra» apre solo le istruzioni e non muove la macchina; la Sonda 3D chiede la macchina collegata e ferma (Pronta).
-- Manuale aggiornato in 5 lingue: assistente AI con i servizi, campanella delle notifiche, riquadro «File aperto», nuove foto delle finestre.
-- Pulsante «Manuale»: il manuale completo si apre dentro il programma, in 5 lingue, con le foto delle finestre.
+- Impostazioni del programma (⚙): nuova voce «Dimensione interfaccia» con Automatica, 100 %, 125 % e 150 %. Automatica rimpicciolisce la finestra solo sugli schermi piccoli; con 125 % o 150 % testi e pulsanti diventano più grandi, comodo sui portatili e sui monitor da 14 pollici. La scelta si applica subito e resta anche alla riapertura.
+- Riscaldamento del mandrino: il pulsante ora dice «Riscaldamento mandrino» ed è più staccato dai comandi della velocità, con una riga di separazione.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
