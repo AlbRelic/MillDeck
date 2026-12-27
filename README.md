@@ -2,33 +2,27 @@
 
 **Prepara i percorsi CAM e porta il lavoro su Makera Z1 e Z1 Pro dalla stessa finestra.**
 
-Software indipendente di Alberto DevLabs · Versione 0.1.42
+Software indipendente di Alberto DevLabs · Versione 0.1.43
 
 <img src="assets/comune/adl-logo-piccolo.png" alt="Alberto DevLabs" width="160">
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.42 · 26/12/2026
+## Novità della versione 0.1.43 · 27/12/2026
 
-- Progetti recenti: all'avvio, nella finestra della scelta del lavoro, ci sono gli ultimi 10 progetti aperti o salvati; un clic li riapre. Un progetto che non c'è più viene tolto dall'elenco.
-- Salvataggio automatico: ogni 2 minuti il lavoro non salvato viene copiato a parte. Se il programma si chiude senza salvare, alla riapertura chiede se riprenderlo o scartare la copia.
-- Notifiche: la campanella in alto conta gli avvisi non letti e apre l'elenco degli avvisi di questa sessione, con «Mostra tutte» e «Svuota l'elenco».
-- Livelli del disegno: nell'elenco «Oggetti» gli oggetti sono raggruppati per livello. Dalla riga del livello si cambiano nome (doppio clic), colore nella vista e visibilità di tutto il livello.
-- «Sposta nel livello…» porta gli oggetti scelti in un livello esistente o in uno nuovo.
-- Centra su un altro oggetto: nel comando Sposta si scelgono gli oggetti da spostare, si preme «Centra su un altro oggetto» e poi si sceglie, nella vista o nell'elenco, l'oggetto su cui centrarli.
-- Misure in cm e m: nei campi in millimetri si può scrivere 2cm (20 mm) o 0,5m (500 mm), anche dentro le espressioni come 1m-20cm.
-- PCB da pacchetto ZIP: nella finestra PCB si può scegliere lo ZIP coi file Gerber ed Excellon; tutti i livelli si aprono insieme coi ruoli riconosciuti dal nome. Si leggono anche le cartelle dentro lo ZIP e i fori salvati come .txt.
-- Libreria in una cartella condivisa: nella finestra delle frese, «Cartella condivisa…» sceglie una cartella di OneDrive, Google Drive o Dropbox; frese, materiali e «Le mie frese» si salvano lì e sugli altri computer si sceglie la stessa cartella.
-- Se due computer cambiano la libreria condivisa insieme, il programma non sovrascrive niente: chiede se tenere quella di questo computer o quella dell'altro.
-- Se nella cartella scelta c'è già una libreria di un altro computer si usa quella, e la libreria di prima di questo computer viene messa da parte. «Solo su questo computer» torna alla libreria locale.
-- Collegamento col cavo USB: la Z1 collegata col cavo compare in «Cerca macchine» come «Z1 · USB» e si collega come in Wi-Fi. Serve il driver USB installato da Makera Studio.
-- Collegamento in seriale: le porte COM del computer compaiono in «Cerca macchine» e la macchina si collega anche da lì (115200).
-- Ricollegamento automatico: se la linea cade durante il lavoro il programma riprova da solo fino a 5 volte, ogni 3 secondi, e dice a che tentativo è. Si spegne con «Ricollega da solo se cade la linea».
-- Uscita esterna automatica nella lavorazione guidata: l'accessorio collegato all'uscita esterna si accende e si spegne insieme al mandrino.
-- Avviso di manutenzione dopo 50 ore di lavoro: le ore si leggono dalla macchina; nella finestra «Manutenzione fatta» azzera il conto, «Ricordamelo più tardi» lo rimanda.
-- Nella pagina Macchina compaiono le ore di lavoro della macchina e quante ne mancano alla prossima manutenzione.
-- La telecamera resta disponibile solo col collegamento Wi-Fi; col cavo USB o in seriale il programma lo dice.
+- Assistente AI: nella Configurazione AI si sceglie il servizio (Claude, ChatGPT, Grok, DeepSeek oppure «Altro compatibile», per esempio un modello locale con Ollama). Ogni servizio ricorda la sua chiave, il suo modello e il suo indirizzo.
+- Assistente AI: la tendina «Modello» legge l'elenco dei modelli direttamente dal servizio; c'è anche «Scrivi a mano…» e «Aggiorna elenco».
+- Assistente AI: «Prova collegamento» dice subito se funziona o il motivo (chiave, credito, indirizzo, modello, rete); sotto la chiave compare il collegamento «Dove crearla».
+- Controllo automatico: quando l'assistente cambia percorsi o valori, il programma ricalcola e legge il certificato di precisione; se qualcosa non va lo scrive in rosso nel pannello dell'assistente.
+- Barra in alto: nuovo riquadro «File aperto» con separatore rosso, il nome del progetto si legge meglio; il pallino arancione indica modifiche non salvate.
+- Libero 4 assi: nuove icone 3D per scegliere la faccia da lavorare (Sopra, Sotto, Davanti, Dietro, Angolo), con la faccia scelta in rosso e la freccia della rotazione.
+- Pulsante «Wiki Makera» per aprire la documentazione ufficiale della macchina.
+- Nuova macro «Vai a X Y»: porta la macchina al punto scritto, alzando prima la fresa.
+- Tolto il comando «Allinea telecamera».
+- Manuale: chiarito che «Monta e calibra» apre solo le istruzioni e non muove la macchina; la Sonda 3D chiede la macchina collegata e ferma (Pronta).
+- Manuale aggiornato in 5 lingue: assistente AI con i servizi, campanella delle notifiche, riquadro «File aperto», nuove foto delle finestre.
+- Pulsante «Manuale»: il manuale completo si apre dentro il programma, in 5 lingue, con le foto delle finestre.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->

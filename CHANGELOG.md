@@ -2,6 +2,21 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.43 · 27/12/2026
+
+- Assistente AI: nella Configurazione AI si sceglie il servizio (Claude, ChatGPT, Grok, DeepSeek oppure «Altro compatibile», per esempio un modello locale con Ollama). Ogni servizio ricorda la sua chiave, il suo modello e il suo indirizzo.
+- Assistente AI: la tendina «Modello» legge l'elenco dei modelli direttamente dal servizio; c'è anche «Scrivi a mano…» e «Aggiorna elenco».
+- Assistente AI: «Prova collegamento» dice subito se funziona o il motivo (chiave, credito, indirizzo, modello, rete); sotto la chiave compare il collegamento «Dove crearla».
+- Controllo automatico: quando l'assistente cambia percorsi o valori, il programma ricalcola e legge il certificato di precisione; se qualcosa non va lo scrive in rosso nel pannello dell'assistente.
+- Barra in alto: nuovo riquadro «File aperto» con separatore rosso, il nome del progetto si legge meglio; il pallino arancione indica modifiche non salvate.
+- Libero 4 assi: nuove icone 3D per scegliere la faccia da lavorare (Sopra, Sotto, Davanti, Dietro, Angolo), con la faccia scelta in rosso e la freccia della rotazione.
+- Pulsante «Wiki Makera» per aprire la documentazione ufficiale della macchina.
+- Nuova macro «Vai a X Y»: porta la macchina al punto scritto, alzando prima la fresa.
+- Tolto il comando «Allinea telecamera».
+- Manuale: chiarito che «Monta e calibra» apre solo le istruzioni e non muove la macchina; la Sonda 3D chiede la macchina collegata e ferma (Pronta).
+- Manuale aggiornato in 5 lingue: assistente AI con i servizi, campanella delle notifiche, riquadro «File aperto», nuove foto delle finestre.
+- Pulsante «Manuale»: il manuale completo si apre dentro il programma, in 5 lingue, con le foto delle finestre.
+
 ## Versione 0.1.42 · 26/12/2026
 
 - Progetti recenti: all'avvio, nella finestra della scelta del lavoro, ci sono gli ultimi 10 progetti aperti o salvati; un clic li riapre. Un progetto che non c'è più viene tolto dall'elenco.
