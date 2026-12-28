@@ -2,24 +2,16 @@
 
 **Prepara i percorsi CAM e porta il lavoro su Makera Z1 e Z1 Pro dalla stessa finestra.**
 
-Software indipendente di Alberto DevLabs · Versione 0.1.46
+Software indipendente di Alberto DevLabs · Versione 0.1.47
 
 <img src="assets/comune/adl-logo-piccolo.png" alt="Alberto DevLabs" width="160">
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.46 · 28/12/2026
+## Novità della versione 0.1.47 · 28/12/2026
 
-- Rilievo da foto con l'AI: nella finestra «Rilievo da immagine» il nuovo interruttore «Stima la profondità della foto con l'AI» capisce cosa è vicino e cosa è lontano (un volto, un animale, un oggetto) e lo rende in rilievo. La rete Depth Anything V2 Small è installata col programma e calcola sul processore, senza internet e senza Python; anche «Prepara immagine» › Mappa di profondità la usa direttamente.
-- Aggiunta «Modello 3D da frase o da foto»: tre servizi online, Meshy, Tripo e Rodin, ognuno con la sua chiave e un piano a pagamento; con Rodin si sceglie anche il livello di dettaglio. Il servizio si chiama solo quando si preme «Crea».
-- Le aggiunte sono sempre disponibili nel menu «Aggiunte»: in Impostazioni non ci sono più le caselle per accenderle.
-- Finestre rifatte con un'immagine, una frase che spiega a cosa servono e i passi da seguire: Ingranaggi, Puzzle, Immagine da frase, Testi avanzati, Codici e serie, Fogli, Aggiorna da file, Foto per posizionare, Comandi da riga, Progetti pronti, Disponi pezzi e PCB › Nuova scheda.
-- PCB › Nuova scheda: la scelta del riferimento per girare la scheda (spine nei fori, staffa ad angolo, secondo zero nell'angolo opposto) si vede con immagini 3D; le spiegazioni lunghe compaiono passando sopra le voci.
-- Libreria frese: nuovo pulsante «Dalla scatola…». Scrivi quello che c'è sulla scatoletta (marca, codice, tipo, diametro o angolo, gambo, lunghezza di taglio): il programma trova la scheda giusta nella libreria oppure ne prepara una nuova partendo dalla fresa più simile.
-- Macro: tre nuove macro (testi, svuota forme chiuse, sgrossa grande e ripassa piccolo) e ogni macro ha la sua immagine.
-- Impostazioni del programma più larghe: il riquadro dell'assistente AI mostra quali servizi sono pronti e i tre passi per collegarne uno.
-- Materiali: 21 immagini nuove per barre tonde, blocchi e piastre.
+- Libreria dei materiali: la colonna del grezzo è più compatta (immagine più bassa, misure su due colonne). Con Parallelepipedo, Tondo e Lastra la finestra resta uguale, senza barra di scorrimento e senza salti quando si cambia forma.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
